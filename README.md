@@ -1,2 +1,3 @@
 # algorithm-py
-Python で書いたアルゴリズム
+
+Python で書いたアルゴリズム集
